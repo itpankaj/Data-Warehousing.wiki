@@ -16,7 +16,7 @@ This Wiki is dedicated to learning and sharing knowledge about Data Warehousing,
 
 3. **Key Concepts in Data Warehousing**
    - Dimensions and Facts
-   - Slowly Changing Dimensions (SCD)
+   - [Slowly Changing Dimensions (SCD)](https://github.com/itpankaj/Data-Warehousing/wiki/Slowly-Changing-Dimensions-(SCD))
    - Surrogate Keys
 
 4. **Google BigQuery**
