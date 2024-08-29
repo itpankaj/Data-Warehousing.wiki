@@ -10,7 +10,7 @@ This Wiki is dedicated to learning and sharing knowledge about Data Warehousing,
    - Importance and benefits of data warehousing
 
 2. **Database Schemas in Data Warehousing**
-   - [Star Schema](./Star-Schema.md)
+   - [Star Schema](https://github.com/itpankaj/Data-Warehousing/wiki/Star-Schema)
    - Snowflake Schema
    - Differences between Star and Snowflake Schemas
 
